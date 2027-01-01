@@ -26,9 +26,9 @@ All EasyQuery server settings are in `Startup.cs`: `AddEasyQuery()` in `Configur
 | .NET | .NET 10 (`net10.0`) |
 | Platform | ASP.NET Core |
 | UI framework | **React 16** (Create React App, `react-scripts` 5), served through `Microsoft.AspNetCore.SpaServices.Extensions` |
-| EasyQuery for .NET | **7.5.0**: `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.SqlServerGate` |
-| EasyData exporters | 1.6.0: `EasyData.Exporters.PdfSharp` (PDF), `EasyData.Exporters.ClosedXML` (Excel) |
-| EasyQuery.JS | **7.5.1** from npm (`@easyquery/core`, `@easyquery/ui`, `@easyquery/enterprise` 7.5.1; `@easydata/core`, `@easydata/ui` 1.6.0) |
+| EasyQuery for .NET | **7.5.2**: `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.SqlServerGate` |
+| EasyData exporters | 1.7.2: `EasyData.Exporters.PdfSharp` (PDF), `EasyData.Exporters.ClosedXML` (Excel) |
+| EasyQuery.JS | **7.5.2** from npm (`@easyquery/core`, `@easyquery/ui`, `@easyquery/enterprise` 7.5.2; `@easydata/core`, `@easydata/ui` 1.7.2) |
 | Query engine | SQL (`UseSqlManager()`) |
 | Data model source | EF Core `DbContext` (`UseDbContext<AppDbContext>`) |
 | EasyQuery API | Middleware: `endpoints.MapEasyQuery(...)`, endpoint `/api/easyquery` |
@@ -176,7 +176,7 @@ Core server project plus a Vite React app. The server works with its database th
    sample's [`ClientApp/package.json`](ClientApp/package.json):
 
    ```bash
-   npm install @easyquery/core@7.5.1 @easyquery/ui@7.5.1 @easyquery/enterprise@7.5.1 @easydata/core@1.6.0 @easydata/ui@1.6.0
+   npm install @easyquery/core@7.5.2 @easyquery/ui@7.5.2 @easyquery/enterprise@7.5.2 @easydata/core@1.7.2 @easydata/ui@1.7.2
    ```
 
    Keep `@easyquery/*` in line with the `Korzh.EasyQuery.*` NuGet packages, and `@easydata/*`
