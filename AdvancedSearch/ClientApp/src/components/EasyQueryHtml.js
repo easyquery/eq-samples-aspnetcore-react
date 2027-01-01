@@ -50,7 +50,7 @@ const AdvacnedSearchHtml = () => (
 
 
                             <div className="eqv-dropdown-container">
-                                <a id="LoadQueryButton" href="javascript::void(0)" className="eqv-button eqv-drop-button">Load <span style={{ float: "right" }}>▼</span></a>
+                                <a id="LoadQueryButton" href="javascript:void(0)" className="eqv-button eqv-drop-button">Load <span style={{ float: "right" }}>▼</span></a>
                                 <div class="eqv-dropdown-content">
                                 </div>
                             </div>
@@ -58,15 +58,15 @@ const AdvacnedSearchHtml = () => (
                             <div class="eqv-dropdown-container">
                                 <a id="StorageDropButton" className="eqv-button eqv-drop-button">Storage <span style={{ float: "right" }}>▼</span></a>
                                 <div class="eqv-dropdown-content">
-                                    <a id="NewQueryButton" href="javascript::void(0)">New query</a>
-                                    <a id="SaveQueryButton" href="javascript::void(0)">Save query</a>
-                                    <a id="CopyQueryButton" href="javascript::void(0)">Save query as...</a>
-                                    <a id="RemoveQueryButton" href="javascript::void(0)">Remove query</a>
+                                    <a id="NewQueryButton" href="javascript:void(0)">New query</a>
+                                    <a id="SaveQueryButton" href="javascript:void(0)">Save query</a>
+                                    <a id="CopyQueryButton" href="javascript:void(0)">Save query as...</a>
+                                    <a id="RemoveQueryButton" href="javascript:void(0)">Remove query</a>
                                 </div>
                             </div>
 
 
-                            <a id="FetchDataButton" href="javascript::void(0)" className="eqv-button eqv-button-execute">Fetch data</a>
+                            <a id="FetchDataButton" href="javascript:void(0)" className="eqv-button eqv-button-execute">Fetch data</a>
                         </div>
                     </div>
                     </div>
